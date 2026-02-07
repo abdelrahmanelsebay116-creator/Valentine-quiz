@@ -1,0 +1,79 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  height: 100vh;
+  background: linear-gradient(135deg, #ffb6c1, #ffd1dc, #ffe6ee);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: 'Cairo', sans-serif;
+  overflow: hidden;
+}
+
+/* soft hearts effect overlay */
+.overlay {
+  position: absolute;
+  inset: 0;
+  background-image: radial-gradient(rgba(255,255,255,0.4) 1px, transparent 1px);
+  background-size: 40px 40px;
+  opacity: 0.4;
+}
+
+.card {
+  position: relative;
+  background: rgba(255,255,255,0.9);
+  padding: 45px 40px;
+  border-radius: 30px;
+  width: 90%;
+  max-width: 420px;
+  text-align: center;
+  box-shadow: 0 25px 60px rgba(255,105,135,0.35);
+  animation: fadeUp 1.8s ease;
+}
+
+h1 {
+  font-family: 'Great Vibes', cursive;
+  font-size: 38px;
+  color: #d94c7d;
+  margin-bottom: 25px;
+}
+
+#question {
+  font-size: 20px;
+  color: #444;
+  margin-bottom: 25px;
+  line-height: 1.6;
+}
+
+button {
+  width: 100%;
+  background: transparent;
+  border: 1px solid #f3a1b6;
+  padding: 12px;
+  margin: 8px 0;
+  border-radius: 25px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: all 0.35s ease;
+  color: #444;
+}
+
+button:hover {
+  background: #f3a1b6;
+  color: white;
+  transform: translateY(-2px);
+}
+
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(25px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
